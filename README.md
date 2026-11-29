@@ -63,10 +63,10 @@ Nesne Tabanlı Programlama (YMH 219) dersi ek uygulama ödevi olarak geliştiril
 ### Sunucu
 ![Sunucu](screenshots/1.png)
 
-### İki İstemci Arasında Mesajlaşma
+### Sunucuya Baglanma 
 ![İstemciler](screenshots/2.png)
 
-### Bağlantı Hatası Bildirimi
+### İki İstemci Arasında Mesajlaşma
 ![Hata](screenshots/3.png)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
